@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="description" content="Send files, text and links between devices on the same Wi-Fi. No install, no account, nothing uploaded." />
-    <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0b0d14" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f4ebe0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0c11" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="/transfer/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/transfer/apple-touch-icon.png" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -13,11 +13,16 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <title>Envoyer</title>
     <script>
-      // Saved light/dark choice, applied before first paint (src/theme.js)
-      try { var t = localStorage.getItem('envoyer.theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t } catch (e) {}
+      // Saved light/dark/system choice, applied before first paint (same rules as src/theme.js)
+      try {
+        var t = localStorage.getItem('envoyer.theme') || 'system'
+        var dark = t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+        document.documentElement.dataset.themePref = t
+      } catch (e) {}
     </script>
-    <script type="module" crossorigin src="/transfer/assets/main-BFTG-eCN.js"></script>
-    <link rel="stylesheet" crossorigin href="/transfer/assets/main-BKD7bWxx.css">
+    <script type="module" crossorigin src="/transfer/assets/main-Bj21Snl-.js"></script>
+    <link rel="stylesheet" crossorigin href="/transfer/assets/main-BhHH7pYt.css">
   <link rel="manifest" href="/transfer/manifest.webmanifest"></head>
   <body>
     <div id="root"></div>
