@@ -1,0 +1,1 @@
+var e=`home:recent`;function t(){try{let t=JSON.parse(localStorage.getItem(e)??`[]`);return Array.isArray(t)?t.filter(e=>typeof e==`string`).slice(0,4):[]}catch{return[]}}function n(n){try{localStorage.setItem(e,JSON.stringify([n,...t().filter(e=>e!==n)].slice(0,4)))}catch{}}export{n,t};

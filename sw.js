@@ -3,8 +3,8 @@
 // else go straight to the network (no respondWith), so apps behave as if it didn't exist.
 // VERSION and PRECACHE are filled in at build time (integrations/service-worker.mjs).
 
-const VERSION = "7cbb4f641626";
-const PRECACHE = ["/","/_home/404.astro_astro_type_script_index_0_lang.DpCrhprY.js","/_home/anton-latin-400-normal.Byf51wtH.woff2","/_home/Apps.astro_astro_type_script_index_0_lang.C6D-Bcvy.js","/_home/apps.BqcwKtn8.js","/_home/Base.DxCXJ6Vn.css","/_home/CommandPalette.astro_astro_type_script_index_0_lang.Djc-E-0x.js","/_home/fuzzy.Bf_E0eRO.js","/_home/Header.astro_astro_type_script_index_0_lang.Bl6k1_Uk.js","/_home/index.Jge-PQ7V.css","/_home/jetbrains-mono-latin-wght-normal.B9CIFXIH.woff2","/_home/live-posts.DHvEx0_K.js","/_home/theme.CiGLF9Ht.js","/_home/Writing.astro_astro_type_script_index_0_lang.BPcy5DCd.js","/404.html","/apple-touch-icon-180x180.png","/favicon.svg","/manifest.webmanifest","/maskable-icon-512x512.png","/pwa-192x192.png","/pwa-512x512.png","/pwa-64x64.png"];
+const VERSION = "b7e63618e4f0";
+const PRECACHE = ["/","/_home/404.astro_astro_type_script_index_0_lang.CMb_ZPNi.js","/_home/anton-latin-400-normal.Byf51wtH.woff2","/_home/AppDialog.astro_astro_type_script_index_0_lang.CDWxBds5.js","/_home/Apps.astro_astro_type_script_index_0_lang.CHHt_8qG.js","/_home/apps.DZv7vvz6.js","/_home/Base.DxCXJ6Vn.css","/_home/CommandPalette.astro_astro_type_script_index_0_lang.1XrD9QhF.js","/_home/fuzzy.Bf_E0eRO.js","/_home/Header.astro_astro_type_script_index_0_lang.Bl6k1_Uk.js","/_home/index.zbC0_yrD.css","/_home/jetbrains-mono-latin-wght-normal.B9CIFXIH.woff2","/_home/live-posts.DHvEx0_K.js","/_home/recent.DPkLDK85.js","/_home/theme.CiGLF9Ht.js","/_home/Writing.astro_astro_type_script_index_0_lang.BPcy5DCd.js","/404.html","/apple-touch-icon-180x180.png","/favicon.svg","/manifest.webmanifest","/maskable-icon-512x512.png","/pwa-192x192.png","/pwa-512x512.png","/pwa-64x64.png"];
 const CACHE = `home-${VERSION}`;
 const OWNED = new Set([...PRECACHE, '/index.html']);
 
