@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /expense/
 Disallow: /excel/
 
 Sitemap: https://vasoyasagar.github.io/sitemap.xml
